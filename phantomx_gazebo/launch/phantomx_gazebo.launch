@@ -8,8 +8,8 @@
     <arg name="yaw" default="0.0" />
 
   <include file="$(find gazebo_ros)/launch/empty_world.launch">
-    <arg name="world_name" value="worlds/empty.world"/>
-    <arg name="paused" value="true"/>
+    <arg name="world_name" value="$(find phantomx_gazebo)/worlds/perception.world"/>
+    <arg name="paused" value="false"/>
   </include>
   
   <arg name="model" default="$(find phantomx_description)/urdf/phantomx.xacro"/>
