@@ -33,8 +33,8 @@
     </include>
 
     <include>
-        <uri>model://gun</uri>
-        <name>gun0</name>
+        <uri>model://donut_frost_1</uri>
+        <name>donut_frost_1</name>
         <pose>5.534412 0.0 0 0 0 0</pose>
     </include>
 
