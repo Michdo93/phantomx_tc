@@ -28,7 +28,7 @@
           <origin xyz="0 0 0" rpy="0 0 0" />
           <geometry>
             <!--box size="0.102 0.109 0.106" /-->
-            <mesh filename="package://phantomx_description/meshes/body.STL"  scale="1 1 1"/>
+            <mesh filename="package://phantomx_description/meshes/body.dae"  scale="1 1 1"/>
           </geometry>
           <material name="Grey">
             <color rgba="0.20 0.20 0.20 1.0"/>
@@ -42,12 +42,6 @@
 
         </collision>
       </link>
-
-
-      <gazebo reference="MP_BODY">    
-        <material>Gazebo/Grey</material>
-      </gazebo>
-
 
     <xacro:leg_l xyz="0.1248 -0.06164  0.001116"  rpy="0 4.7123 0.7853981633974483" suffix="rf"/>
     <xacro:leg_l xyz="0 -0.1034  0.001116"  rpy="0 4.7123 0" suffix="rm"/>
@@ -78,7 +72,7 @@
       <origin xyz="0 -0.0252 0" rpy="0 0 0"  />
       <geometry>
         <!--box size="0.045 0.022 0.0325" /-->
-        <mesh filename="package://phantomx_description/meshes/connect.STL"  scale="1 1 1"/>
+        <mesh filename="package://phantomx_description/meshes/connect.dae"  scale="1 1 1"/>
       </geometry>
       <material name="Grey">
         <color rgba="0.20 0.20 0.20 1.0"/>
@@ -103,7 +97,7 @@
       <origin xyz="0 -0.0252 0" rpy="0 0 0"  />
       <geometry>
         <!--box size="0.045 0.022 0.0325" /-->
-        <mesh filename="package://phantomx_description/meshes/connect.STL"  scale="1 1 1"/>
+        <mesh filename="package://phantomx_description/meshes/connect.dae"  scale="1 1 1"/>
       </geometry>
       <material name="Grey">
         <color rgba="0.20 0.20 0.20 1.0"/>
@@ -129,7 +123,7 @@
       <origin xyz="0 0 0" rpy="0 0 0"  />
       <geometry>
         <!--box size="0.045 0.022 0.0325" /-->
-        <mesh filename="package://phantomx_description/meshes/thigh_l.STL"  scale="1 1 1"/>
+        <mesh filename="package://phantomx_description/meshes/thigh_l.dae"  scale="1 1 1"/>
       </geometry>
       <material name="Grey">
         <color rgba="0.20 0.20 0.20 1.0"/>
@@ -155,7 +149,7 @@
       <origin xyz="0 0 0" rpy="0 0 0"  />
       <geometry>
         <!--box size="0.045 0.022 0.0325" /-->
-        <mesh filename="package://phantomx_description/meshes/tibia_l.STL"  scale="1 1 1"/>
+        <mesh filename="package://phantomx_description/meshes/tibia_l.dae"  scale="1 1 1"/>
       </geometry>
       <material name="Grey">
         <color rgba="0.20 0.20 0.20 1.0"/>
@@ -239,23 +233,6 @@
     </actuator>
   </transmission>
 
-
-
-  <gazebo reference="c1_${suffix}">    
-    <material>Gazebo/Grey</material>
-  </gazebo>
-
-  <gazebo reference="c2_${suffix}">    
-    <material>Gazebo/Grey</material>
-  </gazebo>
-
-  <gazebo reference="thigh_${suffix}">    
-    <material>Gazebo/Grey</material>
-  </gazebo>
-
-  <gazebo reference="tibia_${suffix}">    
-    <material>Gazebo/Grey</material>
-  </gazebo>
 
   
 </xacro:macro>
