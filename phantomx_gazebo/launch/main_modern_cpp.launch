@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>  
+
+    <include file="$(find phantomx_gazebo)/launch/start_world.launch"/>
+
+    <include file="$(find phantomx_gazebo)/launch/spawn.launch">
+        <arg name="x" value="0.0" />
+        <arg name="y" value="0" />
+        <arg name="z" value="1.0" />
+        <arg name="yaw" value="0.0" />
+    </include>
+
+    <include file="$(find phantomx_gazebo)/launch/start_rviz.launch"/>
+
+</launch>

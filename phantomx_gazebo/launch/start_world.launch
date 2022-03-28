@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<launch>
+    <arg name="world_name" default="japanese_street.world"/>
+
+	<include file="$(find worlds_tc)/launch/start_world_template.launch">
+		<arg name="world_name" value="$(arg world_name)"/>
+	</include>
+
+</launch>
