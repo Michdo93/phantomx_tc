@@ -10,6 +10,4 @@
         <arg name="yaw" value="0.0" />
     </include>
 
-    <include file="$(find phantomx_gazebo)/launch/start_rviz.launch"/>
-
 </launch>
