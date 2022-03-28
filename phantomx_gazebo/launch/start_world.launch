@@ -4,6 +4,7 @@
 
 	<include file="$(find worlds_tc)/launch/start_world_template.launch">
 		<arg name="world_name" value="$(arg world_name)"/>
+		<arg name="pause" default="false"/>
 	</include>
 
 </launch>
